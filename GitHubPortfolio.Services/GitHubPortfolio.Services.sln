@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitHubPortfolio.Services", "GitHubPortfolio.Services\GitHubPortfolio.Services.csproj", "{87AC38E5-333A-4EE8-AE9C-271650A1F1F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87AC38E5-333A-4EE8-AE9C-271650A1F1F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87AC38E5-333A-4EE8-AE9C-271650A1F1F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87AC38E5-333A-4EE8-AE9C-271650A1F1F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87AC38E5-333A-4EE8-AE9C-271650A1F1F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F0A4529-D680-4B31-8C64-C54DD0D772F2}
+	EndGlobalSection
+EndGlobal

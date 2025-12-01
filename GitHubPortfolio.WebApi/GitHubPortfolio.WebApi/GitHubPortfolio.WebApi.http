@@ -1,0 +1,6 @@
+@GitHubPortfolio.WebApi_HostAddress = http://localhost:5211
+
+GET {{GitHubPortfolio.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
